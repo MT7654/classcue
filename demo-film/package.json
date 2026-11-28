@@ -1,0 +1,19 @@
+{
+  "name": "demo-film",
+  "version": "1.0.0",
+  "description": "ClassCue 59-second captioned judging film",
+  "scripts": {
+    "render": "remotion render index.jsx ClassCue ../evidence/ClassCue-59s.mp4",
+    "studio": "remotion studio index.jsx"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@remotion/cli": "4.0.547",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.547"
+  }
+}

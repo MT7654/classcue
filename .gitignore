@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+.sites-local/
+test-results/
+*.zip
+
+# Keep raw speaker-to-microphone room captures on the test device.
+evidence/physical/**/*.wav
+evidence/repair/*room/*.wav
+evidence/repair/*physical/*.wav
+evidence/repair/local-endpoint/*.wav
+

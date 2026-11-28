@@ -1,0 +1,22 @@
+{
+  "name": "classcue",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build && node scripts/build-worker.mjs",
+    "preview": "vite preview",
+    "test": "node --test acceptance/order.test.mjs",
+    "test:fixture": "node acceptance/student.mjs",
+    "test:live": "node acceptance/student.mjs --live"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "playwright": "^1.65.1",
+    "typescript": "^5.9.0",
+    "vite": "^7.0.0"
+  },
+  "dependencies": {
+    "@echogarden/fvad-wasm": "^0.2.0"
+  }
+}
